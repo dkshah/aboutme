@@ -25,10 +25,10 @@ class CommonNavigation {
             { id: 'home', label: 'Home', href: 'index.html' },
             { id: 'projects', label: 'Projects', href: 'Projects.html' },
             { id: 'products', label: 'Products', href: 'products.html' },
-            { id: 'blogs', label: 'Blogs & Insights', href: 'blogs.html' },
-            { id: 'career', label: 'Career Mentorship', href: 'career-advice.html' },
-            { id: 'website-build', label: 'Architecture & Hosting', href: 'website-build.html' },
-            { id: 'resume', label: 'Executive Resume', href: 'resume.html', isButton: true }
+            { id: 'blogs', label: 'Blogs', href: 'blogs.html' },
+            { id: 'career', label: 'Mentorship', href: 'career-advice.html' },
+            { id: 'website-build', label: 'Architecture', href: 'website-build.html' },
+            { id: 'resume', label: 'Resume', href: 'resume.html', isButton: true }
         ];
 
         const navLinksHTML = navItems.map(item => {
@@ -46,7 +46,7 @@ class CommonNavigation {
                             <div class="brand-logo-icon">DS</div>
                             <div class="brand-info">
                                 <span class="brand-name">Dipen Shah</span>
-                                <span class="brand-title">Senior Solution Architect &amp; Tech Leader</span>
+                                <span class="brand-title">Solutions Architect &bull; Azure &amp; AWS</span>
                             </div>
                         </div>
                     </a>

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -15,7 +15,7 @@
     <!-- Typography: Inter + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -551,7 +551,7 @@
                     modalBody.innerHTML = `
                         <div style="margin-bottom: 1.5rem;">
                             <span class="badge tag-teal" style="margin-bottom: 0.75rem;">${data.badge}</span>
-                            <h2 style="font-size: 1.8rem; color: #FFFFFF; margin-bottom: 0.5rem;">${data.title}</h2>
+                            <h2 style="font-size: 1.8rem; color: var(--text-primary); margin-bottom: 0.5rem;">${data.title}</h2>
                             <div class="mono" style="color: var(--blue-accent); font-size: 0.9rem;">${data.metrics}</div>
                         </div>
 
@@ -561,11 +561,11 @@
                         </div>
 
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
-                            <div style="background: rgba(11, 17, 32, 0.7); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-hairline);">
+                            <div style="background: var(--bg-surface-elevated); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-hairline);">
                                 <h4 style="color: #EF4444; font-size: 0.9rem; text-transform: uppercase; margin-bottom: 0.5rem; font-family: var(--font-mono);"><i class="fas fa-exclamation-triangle"></i> Business Challenge</h4>
                                 <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">${data.problem}</p>
                             </div>
-                            <div style="background: rgba(11, 17, 32, 0.7); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-hairline);">
+                            <div style="background: var(--bg-surface-elevated); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-hairline);">
                                 <h4 style="color: var(--teal-light); font-size: 0.9rem; text-transform: uppercase; margin-bottom: 0.5rem; font-family: var(--font-mono);"><i class="fas fa-microchip"></i> Architectural Blueprint</h4>
                                 <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">${data.solution}</p>
                             </div>
@@ -577,7 +577,7 @@
                         </div>
 
                         <div style="margin-bottom: 1.5rem;">
-                            <h4 style="color: #FFFFFF; font-size: 0.95rem; text-transform: uppercase; margin-bottom: 0.6rem; font-family: var(--font-mono);">Quantifiable Business Outcomes</h4>
+                            <h4 style="color: var(--text-primary); font-size: 0.95rem; text-transform: uppercase; margin-bottom: 0.6rem; font-family: var(--font-mono);">Quantifiable Business Outcomes</h4>
                             <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">
                                 ${outcomesList}
                             </ul>

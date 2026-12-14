@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -15,7 +15,7 @@
     <!-- Typography: Inter + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -33,7 +33,7 @@
            SCREEN VIEW STYLING (Dark Architecture System)
            ===================================================================== */
         .skill-card {
-            background: rgba(11, 17, 32, 0.6);
+            background: var(--bg-surface-elevated);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-md);
             padding: 1.15rem;
@@ -45,7 +45,7 @@
         }
 
         .cert-card {
-            background: rgba(11, 17, 32, 0.7);
+            background: var(--bg-surface-elevated);
             border: 1px solid var(--border-hairline);
             padding: 1rem;
             border-radius: var(--radius-md);
@@ -54,7 +54,7 @@
         }
 
         .award-card {
-            background: rgba(11, 17, 32, 0.6);
+            background: var(--bg-surface-elevated);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-md);
             padding: 1.25rem;
@@ -63,7 +63,7 @@
         }
 
         .hackathon-card {
-            background: rgba(11, 17, 32, 0.6);
+            background: var(--bg-surface-elevated);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-md);
             padding: 1rem;
@@ -518,7 +518,7 @@
     </aside>
 
     <!-- Copy Link Notification Toast -->
-    <div id="toast-notify" style="position: fixed; bottom: 6.5rem; right: 2rem; background: var(--teal-primary); color: #FFFFFF; padding: 0.65rem 1.25rem; border-radius: var(--radius-md); font-size: 0.88rem; font-weight: 600; box-shadow: var(--shadow-md); display: none; z-index: 1000;">
+    <div id="toast-notify" style="position: fixed; bottom: 6.5rem; right: 2rem; background: var(--teal-primary); color: var(--text-primary); padding: 0.65rem 1.25rem; border-radius: var(--radius-md); font-size: 0.88rem; font-weight: 600; box-shadow: var(--shadow-md); display: none; z-index: 1000;">
         <i class="fas fa-check-circle"></i> Resume link copied to clipboard!
     </div>
 
@@ -532,7 +532,7 @@
             <!-- Resume Header -->
             <header class="resume-header">
                 <div>
-                    <h1 style="font-size: 2.6rem; font-weight: 800; color: #FFFFFF; line-height: 1.15; margin-bottom: 0.35rem; letter-spacing: -0.02em;">
+                    <h1 style="font-size: 2.6rem; font-weight: 800; color: var(--text-primary); line-height: 1.15; margin-bottom: 0.35rem; letter-spacing: -0.02em;">
                         DIPEN SHAH
                     </h1>
                     <div class="header-role" style="font-size: 1.35rem; font-weight: 700; color: var(--teal-light); margin-bottom: 0.85rem;">
@@ -782,25 +782,25 @@
                     <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #F59E0B; font-weight: 700;">AZ-305 &bull; EXPERT</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Azure Solutions Architect Expert</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Azure Solutions Architect Expert</h4>
                             <span class="tag tag-blue" style="font-size: 0.72rem;">Microsoft Certified | AZ-305 Expert</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #38BDF8; font-weight: 700;">AZ-104 &bull; ASSOCIATE</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Azure Administrator Associate</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Azure Administrator Associate</h4>
                             <span class="tag tag-blue" style="font-size: 0.72rem;">Microsoft Certified | AZ-104 Associate</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #2DD4BF; font-weight: 700;">DP-420 &bull; SPECIALTY</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Azure Cosmos DB Developer Specialty</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Azure Cosmos DB Developer Specialty</h4>
                             <span class="tag tag-teal" style="font-size: 0.72rem;">Microsoft Certified | DP-420 Specialty</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #A78BFA; font-weight: 700;">AI-900 &bull; FUNDAMENTALS</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Azure AI Fundamentals</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Azure AI Fundamentals</h4>
                             <span class="tag" style="font-size: 0.72rem;">Microsoft Certified | AI-900 Fundamentals</span>
                         </div>
                     </div>
@@ -814,37 +814,37 @@
                     <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: var(--teal-light);">MDM SAAS &bull; FOUNDATION</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">MDM SaaS Foundation</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">MDM SaaS Foundation</h4>
                             <span class="tag tag-teal" style="font-size: 0.72rem;">Informatica Certified | Foundation</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: var(--blue-accent);">MDM ASSOCIATE</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">MDM SaaS Associate</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">MDM SaaS Associate</h4>
                             <span class="tag tag-blue" style="font-size: 0.72rem;">Informatica Certified | Associate</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: var(--teal-light);">CDGC &bull; GOVERNANCE</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Cloud Data Governance &amp; Catalog Foundation</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Cloud Data Governance &amp; Catalog Foundation</h4>
                             <span class="tag tag-teal" style="font-size: 0.72rem;">Informatica Certified | Foundation</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: var(--blue-accent);">iPaaS &bull; INTEGRATION</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">iPaaS Foundation</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">iPaaS Foundation</h4>
                             <span class="tag tag-blue" style="font-size: 0.72rem;">Informatica Certified | Foundation</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: var(--teal-light);">IDMC &bull; DATABRICKS</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">IDMC for Databricks Foundation Series</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">IDMC for Databricks Foundation Series</h4>
                             <span class="tag" style="font-size: 0.72rem;">Informatica Certified</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: var(--blue-accent);">GPTS-CDGC</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">GPTS-CDGC Associate Bootcamp Series</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">GPTS-CDGC Associate Bootcamp Series</h4>
                             <span class="tag" style="font-size: 0.72rem;">Informatica Certified</span>
                         </div>
                     </div>
@@ -858,61 +858,61 @@
                     <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #10B981;">SERVICENOW &bull; EXECUTIVE</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Now Assist Executive</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Now Assist Executive</h4>
                             <span class="tag tag-teal" style="font-size: 0.72rem;">ServiceNow Micro-Certification | Executive</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #10B981;">SERVICENOW &bull; AGENTIC AI</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Agentic AI Executive</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Agentic AI Executive</h4>
                             <span class="tag tag-teal" style="font-size: 0.72rem;">ServiceNow Micro-Certification | Executive</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #A78BFA;">SNYK &bull; OCT 2025</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Snyk Certified Technical Professional</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Snyk Certified Technical Professional</h4>
                             <span class="tag" style="font-size: 0.72rem;">Snyk | Issued Oct 2025</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #A78BFA;">SNYK &bull; NOV 2025</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Snyk Implementation Pro</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Snyk Implementation Pro</h4>
                             <span class="tag" style="font-size: 0.72rem;">Snyk | Issued Nov 2025</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #10B981;">MONGODB &bull; NOV 2025</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">MongoDB SI Associate</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">MongoDB SI Associate</h4>
                             <span class="tag tag-teal" style="font-size: 0.72rem;">MongoDB | Issued Nov 2025</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #F59E0B;">DATABRICKS ACADEMY</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Academy Accreditation - Databricks Fundamentals</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Academy Accreditation - Databricks Fundamentals</h4>
                             <span class="tag" style="font-size: 0.72rem;">Databricks Academy | Fundamentals</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #F59E0B;">DATABRICKS ACADEMY &bull; GEN AI</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">Partner Training - Gen AI &amp; LLM on Databricks</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">Partner Training - Gen AI &amp; LLM on Databricks</h4>
                             <span class="tag tag-teal" style="font-size: 0.72rem;">Databricks Academy | Specialty</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #EC4899;">PENDO &bull; PRODUCT AI</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">AI for Product Management</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">AI for Product Management</h4>
                             <span class="tag" style="font-size: 0.72rem;">Pendo | Specialty</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #38BDF8;">FOUNDATION</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">GitHub Foundation</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">GitHub Foundation</h4>
                             <span class="tag tag-blue" style="font-size: 0.72rem;">GitHub Certified | Foundation</span>
                         </div>
 
                         <div class="cert-card">
                             <div class="mono" style="font-size: 0.75rem; color: #F59E0B;">AWS &bull; ASSOCIATE</div>
-                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin: 0.25rem 0;">AWS Developer Associate</h4>
+                            <h4 style="font-size: 0.95rem; color: var(--text-primary); margin: 0.25rem 0;">AWS Developer Associate</h4>
                             <span class="tag" style="font-size: 0.72rem;">Amazon Web Services</span>
                         </div>
                     </div>
@@ -968,7 +968,7 @@
                     <div class="hackathon-card">
                         <i class="fas fa-trophy" style="font-size: 1.5rem; color: #F59E0B;"></i>
                         <div>
-                            <strong style="color: #FFFFFF; font-size: 0.92rem; display: block;">CMI Hackathon Winner (Sep 2025)</strong>
+                            <strong style="color: var(--text-primary); font-size: 0.92rem; display: block;">CMI Hackathon Winner (Sep 2025)</strong>
                             <span style="font-size: 0.8rem; color: var(--text-secondary);">Tata Consultancy Services</span>
                         </div>
                     </div>
@@ -976,7 +976,7 @@
                     <div class="hackathon-card">
                         <i class="fas fa-trophy" style="font-size: 1.5rem; color: #F59E0B;"></i>
                         <div>
-                            <strong style="color: #FFFFFF; font-size: 0.92rem; display: block;">13x Weekly Hackathon Winner</strong>
+                            <strong style="color: var(--text-primary); font-size: 0.92rem; display: block;">13x Weekly Hackathon Winner</strong>
                             <span style="font-size: 0.8rem; color: var(--text-secondary);">Tata Consultancy Services</span>
                         </div>
                     </div>
@@ -984,7 +984,7 @@
                     <div class="hackathon-card">
                         <i class="fas fa-trophy" style="font-size: 1.5rem; color: var(--teal-light);"></i>
                         <div>
-                            <strong style="color: #FFFFFF; font-size: 0.92rem; display: block;">I3C Hackathon Winner (Jan 2022)</strong>
+                            <strong style="color: var(--text-primary); font-size: 0.92rem; display: block;">I3C Hackathon Winner (Jan 2022)</strong>
                             <span style="font-size: 0.8rem; color: var(--text-secondary);">Azilen Technologies Pvt. Ltd.</span>
                         </div>
                     </div>
@@ -992,7 +992,7 @@
                     <div class="hackathon-card">
                         <i class="fas fa-trophy" style="font-size: 1.5rem; color: #38BDF8;"></i>
                         <div>
-                            <strong style="color: #FFFFFF; font-size: 0.92rem; display: block;">Hackathon Winner (Dec 2019)</strong>
+                            <strong style="color: var(--text-primary); font-size: 0.92rem; display: block;">Hackathon Winner (Dec 2019)</strong>
                             <span style="font-size: 0.8rem; color: var(--text-secondary);">Analytix Business Solutions</span>
                         </div>
                     </div>
@@ -1005,7 +1005,7 @@
                     <i class="fas fa-graduation-cap"></i> Education
                 </h2>
                 <div>
-                    <h3 style="font-size: 1.05rem; color: #FFFFFF; margin-bottom: 0.2rem;">BE, Computer Engineering</h3>
+                    <h3 style="font-size: 1.05rem; color: var(--text-primary); margin-bottom: 0.2rem;">BE, Computer Engineering</h3>
                     <div style="font-size: 0.88rem; color: var(--text-secondary);">HNGU (2006 &ndash; 2010)</div>
                 </div>
             </section>
@@ -1020,7 +1020,7 @@
                 <span class="section-eyebrow">
                     <i class="fas fa-paper-plane"></i> Direct Executive Inquiry
                 </span>
-                <h2 style="font-size: 2.2rem; color: #FFFFFF; font-weight: 800;">Enterprise Contact &amp; Advisory</h2>
+                <h2 style="font-size: 2.2rem; color: var(--text-primary); font-weight: 800;">Enterprise Contact &amp; Advisory</h2>
                 <p style="color: var(--text-secondary); font-size: 0.98rem; margin-top: 0.5rem;">
                     Initiate an inquiry regarding Solutions Architecture Leadership roles, Strategic Cloud Advisory, or Technical Consultations.
                 </p>
@@ -1040,22 +1040,22 @@
             <form id="enterprise-contact-form" onsubmit="handleContactSubmit(event)" style="max-width: 720px; margin: 0 auto;">
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
                     <div>
-                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.5rem;">Full Name *</label>
+                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">Full Name *</label>
                         <input type="text" id="contact-name" class="input-field" placeholder="e.g., Sarah Jenkins" required>
                     </div>
                     <div>
-                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.5rem;">Work Email Address *</label>
+                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">Work Email Address *</label>
                         <input type="email" id="contact-email" class="input-field" placeholder="e.g., s.jenkins@enterprise.com" required>
                     </div>
                 </div>
 
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
                     <div>
-                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.5rem;">Organization / Company *</label>
+                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">Organization / Company *</label>
                         <input type="text" id="contact-company" class="input-field" placeholder="e.g., Global Enterprise Corp" required>
                     </div>
                     <div>
-                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.5rem;">Engagement Nature *</label>
+                        <label style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">Engagement Nature *</label>
                         <select id="contact-nature" class="input-field" style="background-color: #111A2E;" required>
                             <option value="leadership">Solutions Architect Role (Full-time / Advisory)</option>
                             <option value="audit">Cloud Architecture Review &amp; Migration</option>
@@ -1066,7 +1066,7 @@
                 </div>
 
                 <div style="margin-bottom: 2rem;">
-                    <label style="display: block; font-size: 0.88rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.5rem;">Executive Message / Scope *</label>
+                    <label style="display: block; font-size: 0.88rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">Executive Message / Scope *</label>
                     <textarea id="contact-message" class="input-field" rows="4" placeholder="Detail your organization's architectural context, timeline, or consultation objectives..." required></textarea>
                 </div>
 
@@ -1076,7 +1076,7 @@
 
                 <div id="contact-success" style="display: none; margin-top: 1.5rem; background: rgba(16, 185, 129, 0.15); border: 1px solid #10B981; border-radius: var(--radius-md); padding: 1.5rem; text-align: center;">
                     <i class="fas fa-check-circle" style="font-size: 2rem; color: #10B981; margin-bottom: 0.5rem;"></i>
-                    <h4 id="contact-success-title" style="color: #FFFFFF; font-size: 1.2rem;">Inquiry Sent to erdipenshah23@gmail.com</h4>
+                    <h4 id="contact-success-title" style="color: var(--text-primary); font-size: 1.2rem;">Inquiry Sent to erdipenshah23@gmail.com</h4>
                     <p id="contact-success-desc" style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.25rem; line-height: 1.6;">
                         Thank you for reaching out. Your executive inquiry has been addressed directly to <strong>erdipenshah23@gmail.com</strong>. You will receive an executive response within 24 business hours.
                     </p>
