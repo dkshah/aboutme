@@ -287,16 +287,17 @@ a:hover {
 }
 
 .nav-link {
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 500;
     color: var(--text-secondary);
-    padding: 0.55rem 0.9rem;
+    padding: 0.55rem 0.72rem;
     border-radius: var(--radius-sm);
     transition: var(--transition-fast);
     position: relative;
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
+    white-space: nowrap;
 }
 
 .nav-link:hover {
@@ -1438,6 +1439,252 @@ a:hover {
 }
 
 /* ==========================================================================
+   PRODUCTS SHOWCASE PAGE & HOMEPAGE PREVIEW
+   ========================================================================== */
+.products-showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.25rem;
+    align-items: stretch;
+}
+
+.product-showcase-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: var(--radius-lg);
+    padding: 2.25rem;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.product-showcase-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--teal-accent), var(--blue-electric));
+    opacity: 0.85;
+}
+
+.product-showcase-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue-border);
+    box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.65), 0 0 28px rgba(14, 165, 233, 0.22);
+}
+
+.product-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.4rem;
+}
+
+.product-identity {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.1rem;
+}
+
+.product-icon-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.55rem;
+    flex-shrink: 0;
+}
+
+.product-icon-teal {
+    background: var(--teal-subtle);
+    border: 1px solid var(--teal-border);
+    color: var(--teal-light);
+}
+
+.product-icon-blue {
+    background: var(--blue-subtle);
+    border: 1px solid var(--blue-border);
+    color: var(--blue-accent);
+}
+
+.product-status-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+}
+
+.product-live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #34D399;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-full);
+}
+
+.product-domain-pill {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-hairline);
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-full);
+}
+
+.product-name {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 0.2rem;
+    letter-spacing: -0.02em;
+}
+
+.product-subtitle-line {
+    font-size: 0.9rem;
+    color: var(--teal-light);
+    font-weight: 500;
+    margin: 0;
+}
+
+.product-tagline-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    background: rgba(11, 17, 32, 0.6);
+    border-left: 3px solid var(--blue-electric);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 0.85rem 1.1rem;
+    margin-bottom: 1.25rem;
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.45;
+}
+
+.product-tagline-box i {
+    color: var(--blue-accent);
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    opacity: 0.85;
+}
+
+.product-description {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.product-description strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.product-features-block {
+    background: rgba(11, 17, 32, 0.45);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.35rem;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+.product-features-heading {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--blue-accent);
+    margin-bottom: 0.9rem;
+}
+
+.product-feature-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.product-feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+.product-feature-list li i {
+    color: var(--teal-light);
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+    width: 16px;
+    text-align: center;
+}
+
+.product-feature-list li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.product-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border-hairline);
+    margin-top: auto;
+}
+
+.product-url-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    word-break: break-all;
+}
+
+.product-url-link:hover {
+    color: var(--blue-accent);
+}
+
+.products-cta-banner {
+    margin-top: 3.5rem;
+    background: linear-gradient(135deg, rgba(16, 42, 84, 0.65) 0%, rgba(13, 148, 136, 0.2) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: var(--radius-lg);
+    padding: 2.25rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/* ==========================================================================
    RESPONSIVE DESIGN (DESKTOP, TABLETS, PHONES & IPHONES)
    Complete responsive rules ensuring zero overlapping, touch-optimized
    hit targets (>=44px), and fluid container adaptations.
@@ -1476,6 +1723,11 @@ html, body {
     .projects-grid, .blogs-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
+    }
+
+    .products-showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
     }
 
     .tech-spec-grid {
@@ -1522,6 +1774,23 @@ html, body {
 
     .container {
         padding: 0 1rem;
+    }
+
+    .product-showcase-card {
+        padding: 1.5rem;
+    }
+
+    .product-card-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .product-card-footer .btn {
+        justify-content: center;
+    }
+
+    .products-cta-banner {
+        padding: 1.75rem 1.5rem;
     }
 
     /* Modern Sticky Navigation on Mobile */

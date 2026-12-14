@@ -10,6 +10,7 @@ class CommonNavigation {
         const filename = path.split('/').pop() || 'index.html';
         
         if (filename === '' || filename === 'index.html' || filename === 'index_new.html') return 'home';
+        if (filename.includes('product')) return 'products';
         if (filename.includes('project')) return 'projects';
         if (filename.includes('blog')) return 'blogs';
         if (filename.includes('career') || filename.includes('carrer')) return 'career';
@@ -23,6 +24,7 @@ class CommonNavigation {
         const navItems = [
             { id: 'home', label: 'Home', href: 'index.html' },
             { id: 'projects', label: 'Projects', href: 'Projects.html' },
+            { id: 'products', label: 'Products', href: 'products.html' },
             { id: 'blogs', label: 'Blogs & Insights', href: 'blogs.html' },
             { id: 'career', label: 'Career Mentorship', href: 'career-advice.html' },
             { id: 'website-build', label: 'Architecture & Hosting', href: 'website-build.html' },

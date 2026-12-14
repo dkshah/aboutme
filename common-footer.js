@@ -39,6 +39,7 @@ class CommonFooter {
                             <ul class="footer-links">
                                 <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size: 0.7rem; color: var(--teal-light);"></i> Executive Home</a></li>
                                 <li><a href="Projects.html"><i class="fas fa-chevron-right" style="font-size: 0.7rem; color: var(--teal-light);"></i> Architecture Projects</a></li>
+                                <li><a href="products.html"><i class="fas fa-chevron-right" style="font-size: 0.7rem; color: var(--teal-light);"></i> Products Built</a></li>
                                 <li><a href="blogs.html"><i class="fas fa-chevron-right" style="font-size: 0.7rem; color: var(--teal-light);"></i> Thought Leadership</a></li>
                                 <li><a href="career-advice.html"><i class="fas fa-chevron-right" style="font-size: 0.7rem; color: var(--teal-light);"></i> Career Mentorship</a></li>
                                 <li><a href="website-build.html"><i class="fas fa-chevron-right" style="font-size: 0.7rem; color: var(--teal-light);"></i> Personal Infrastructure</a></li>
